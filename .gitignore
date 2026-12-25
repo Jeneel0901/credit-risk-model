@@ -1,0 +1,27 @@
+
+# Python environments
+.venv/
+.venv313/
+.venv_test/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Raw and processed datasets
+data/raw/*
+data/processed/*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+
