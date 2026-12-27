@@ -1,9 +1,9 @@
 # Credit Risk Prediction Model
 
 ## Project Overview
-A machine learning project that predicts the likelihood of loan default using borrower and loan information.
+A machine learning experiment that uses borrower and loan data to forecast the probability of loan default.
 
-The project uses Logistic Regression with a preprocessing pipeline to handle numerical and categorical features.
+For handling numerical and categorical features, the project employs Logistic Regression with a preprocessing pipeline.
 
 ## Dataset
 - Source: [Kaggle – Credit Risk Dataset](https://www.kaggle.com/datasets/laotse/credit-risk-dataset)
